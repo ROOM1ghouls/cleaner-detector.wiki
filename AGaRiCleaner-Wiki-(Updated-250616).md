@@ -1,17 +1,17 @@
 <html><head></head><body><h1>AGaRiCleaner Wiki</h1>
 <h2>목차</h2>
 <ol>
-<li><a href="https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94">프로젝트 개요</a></li>
-<li><a href="https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">기술 스택</a></li>
-<li><a href="https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">아키텍처</a></li>
-<li><a href="https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95">개발 과정</a></li>
-<li><a href="https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%EC%84%B1%EB%8A%A5-%EB%B0%8F-%EB%B2%A4%EC%B9%98%EB%A7%88%ED%81%AC">성능 및 벤치마크</a></li>
-<li><a href="https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%EB%B0%B0%ED%8F%AC-%EA%B0%80%EC%9D%B4%EB%93%9C">배포 가이드</a></li>
-<li><a href="https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#api-%EC%83%81%EC%84%B8-%EB%AC%B8%EC%84%9C">API 상세 문서</a></li>
-<li><a href="https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%EB%AA%A8%EB%8D%B8-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4">모델 상세 정보</a></li>
-<li><a href="https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%85%8B-%EC%A0%95%EB%B3%B4">데이터셋 정보</a></li>
-<li><a href="https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85">트러블슈팅</a></li>
-<li><a href="https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%ED%96%A5%ED%9B%84-%EA%B3%84%ED%9A%8D">향후 계획</a></li>
+<li>프로젝트 개요</a></li>
+<li>기술 스택</a></li>
+<li>아키텍처</a></li>
+<li>개발 과정</a></li>
+<li>성능 및 벤치마크</a></li>
+<li>배포 가이드</a></li>
+<li>API 상세 문서</a></li>
+<li>모델 상세 정보</a></li>
+<li>데이터셋 정보</a></li>
+<li>트러블슈팅</a></li>
+<li>향후 계획</a></li>
 </ol>
 <hr>
 <h2>프로젝트 개요</h2>
@@ -477,21 +477,21 @@ nvcc --version
 <li><strong>커뮤니티</strong>: GitHub stars &gt; 1000</li>
 </ul>
 <hr>
-<p>이 Wiki는 지속적으로 업데이트되며, 프로젝트의 발전에 따라 새로운 섹션이 추가될 예정입니다. 기여를 원하시는 분들은 <a href="https://claude.ai/chat/CONTRIBUTING.md">CONTRIBUTING.md</a>를 참고해주세요.</p></body></html># AGaRiCleaner Wiki
+<p>이 Wiki는 지속적으로 업데이트되며, 프로젝트의 발전에 따라 새로운 섹션이 추가될 예정입니다. 기여를 원하시는 분들은 <a href="https://github.com/ROOM1ghouls/cleaner-detector/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>를 참고해주세요.</p></body></html># AGaRiCleaner Wiki
 
 ## 목차
 
-1. [[프로젝트 개요](https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)](#프로젝트-개요)
-2. [[기술 스택](https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)](#기술-스택)
-3. [[아키텍처](https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)](#아키텍처)
-4. [[개발 과정](https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95)](#개발-과정)
-5. [[성능 및 벤치마크](https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%EC%84%B1%EB%8A%A5-%EB%B0%8F-%EB%B2%A4%EC%B9%98%EB%A7%88%ED%81%AC)](#성능-및-벤치마크)
-6. [[배포 가이드](https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%EB%B0%B0%ED%8F%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)](#배포-가이드)
-7. [[API 상세 문서](https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#api-%EC%83%81%EC%84%B8-%EB%AC%B8%EC%84%9C)](#api-상세-문서)
-8. [[모델 상세 정보](https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%EB%AA%A8%EB%8D%B8-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4)](#모델-상세-정보)
-9. [[데이터셋 정보](https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%85%8B-%EC%A0%95%EB%B3%B4)](#데이터셋-정보)
-10. [[트러블슈팅](https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85)](#트러블슈팅)
-11. [[향후 계획](https://claude.ai/chat/24b8b96f-48e8-489c-82ea-e45218f96ca5#%ED%96%A5%ED%9B%84-%EA%B3%84%ED%9A%8D)](#향후-계획)
+1. [[프로젝트 개요]](#프로젝트-개요)
+2. [[기술 스택]](#기술-스택)
+3. [[아키텍처]](#아키텍처)
+4. [[개발 과정]](#개발-과정)
+5. [[성능 및 벤치마크]](#성능-및-벤치마크)
+6. [[배포 가이드]](#배포-가이드)
+7. [[API 상세 문서]](#api-상세-문서)
+8. [[모델 상세 정보]](#모델-상세-정보)
+9. [[데이터셋 정보]](#데이터셋-정보)
+10. [[트러블슈팅]](#트러블슈팅)
+11. [[향후 계획]](#향후-계획)
 
 ---
 
@@ -699,7 +699,7 @@ Input Text
 
 ```bash
 # 1. 저장소 클론
-git clone https://github.com/your-username/cleaner.git
+git clone https://github.com/ROOM1ghouls/cleaner-detector.git
 cd cleaner
 
 # 2. 가상환경 생성
@@ -1180,4 +1180,4 @@ nvcc --version
 
 ---
 
-이 Wiki는 지속적으로 업데이트되며, 프로젝트의 발전에 따라 새로운 섹션이 추가될 예정입니다. 기여를 원하시는 분들은 [[CONTRIBUTING.md](https://claude.ai/chat/CONTRIBUTING.md)](CONTRIBUTING.md)를 참고해주세요.
+이 Wiki는 지속적으로 업데이트되며, 프로젝트의 발전에 따라 새로운 섹션이 추가될 예정입니다. 기여를 원하시는 분들은 [[CONTRIBUTING.md](https://github.com/ROOM1ghouls/cleaner-detector/blob/main/CONTRIBUTING.md)](CONTRIBUTING.md)를 참고해주세요.
