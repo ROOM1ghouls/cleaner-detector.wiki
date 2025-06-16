@@ -701,4 +701,4 @@ nvcc --version
 
 ---
 
-이 Wiki는 지속적으로 업데이트되며, 프로젝트의 발전에 따라 새로운 섹션이 추가될 예정입니다. 기여를 원하시는 분들은 [CONTRIBUTING.md](CONTRIBUTING.md)를 참고해주세요.
+이 Wiki는 지속적으로 업데이트되며, 프로젝트의 발전에 따라 새로운 섹션이 추가될 예정입니다. 기여를 원하시는 분들은 [[CONTRIBUTING.md](https://github.com/ROOM1ghouls/cleaner-detector/blob/main/CONTRIBUTING.md)](CONTRIBUTING.md)를 참고해주세요.
